@@ -1,1 +1,1 @@
-Repository baru dari PC lokal git 
+Belajar git ignore
